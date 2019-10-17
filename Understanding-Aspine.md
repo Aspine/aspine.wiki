@@ -8,4 +8,6 @@ This script where the server is run, it interacts with the client and handles al
 
 It uses the following libraries:
 * [express](https://www.npmjs.com/package/express)
-* [body-parser](https://www.npmjs.com/package/body-parser)
+* [body-parser](https://www.npmjs.com/package/body-parser)(Used as bodyParser)
+* [express-session](https://www.npmjs.com/package/express-session)(Used as session)
+* [http](
